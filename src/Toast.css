@@ -1,0 +1,38 @@
+/* Định dạng cho thông báo */
+.toast-notification {
+  position: fixed; /* Luôn cố định trên màn hình */
+  top: 20px; /* Cách top 20px */
+  right: 20px; /* Cách right 20px */
+  padding: 12px 20px;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  z-index: 1000; /* Luôn nổi lên trên */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  
+  /* Hiệu ứng mờ vào */
+  animation: toast-in 0.5s ease;
+}
+
+/* Kiểu thông báo thành công (màu xanh) */
+.toast-notification.success {
+  background-color: #28a745; 
+}
+
+/* Kiểu thông báo lỗi (màu đỏ) */
+.toast-notification.error {
+  background-color: #dc3545;
+}
+
+/* Keyframes cho hiệu ứng */
+@keyframes toast-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
